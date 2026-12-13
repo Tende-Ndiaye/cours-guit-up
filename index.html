@@ -1,0 +1,24 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Manipulation CSS avec JavaScript</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+<!-- Le body contient tout ce qui est visible sur la page -->
+    <div class="conteneur"> <!-- Boîte principale qui regroupe le contenu (stylisable via la classe "conteneur") -->
+
+         <h1 id="titre">Manipulation du CSS avec JavaScript</h1> <!-- Titre principal ; l'id permet à JavaScript de le cibler -->
+
+         <p id="texte">JavaScript permet de modifier l'apparence d'une page web.</p> <!-- Paragraphe ciblable par JavaScript grâce à son id -->
+
+        <button onclick="changerStyle()">Changer le style</button> <!-- Au clic, appelle la fonction changerStyle() définie dans script.js -->
+
+         <button onclick="reinitialiser()">Réinitialiser</button> <!-- Au clic, appelle la 	fonction reinitialiser() pour remettre le style d'origine -->
+    </div>
+     <script src="script.js"></script> <!-- Charge le fichier JavaScript ; 
+     placé en bas pour que les éléments HTML existent déjà quand le script s'exécute -->
+</body>
+</html>

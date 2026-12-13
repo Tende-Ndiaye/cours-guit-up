@@ -1,0 +1,44 @@
+/* Style de la page entière */
+body{
+ font-family: Arial, Helvetica, sans-serif; /* Police utilisée (si Arial n'existe pas,Helvetica, sinon n'importe quelle sans-serif) */
+ background-color: #f2f2f2;   /* Fond gris très clair */
+ text-align: center;     /* Tout le texte est centré */
+ padding: 50px;    /* Espace intérieur autour du contenu de la 	page */
+}
+
+
+/* Style de la boîte principale (div class="conteneur") */
+.conteneur{
+ background-color: white;  /* Fond blanc pour ressortir sur le gris de la page */
+ padding: 30px;           /* Espace entre la bordure et le contenu */
+ margin: auto;   /* Centre la boîte horizontalement */
+ max-width: 600px;   /* Largeur maximale de la boîte */
+ border-radius: 10px;     /* Coins arrondis */
+ border: 2px solid navy;     /* Bordure bleu marine de 2px */
+}
+
+
+    /* Style du titre principal */
+h1{
+     color: navy;            /* Titre en bleu marine */
+     font-size: 28px;   /* Taille du titre */
+}
+
+
+/* Style des paragraphes */
+p{
+    color: #333;        /* Gris foncé (plus doux que le noir pur) */
+    font-size: 18px;        /* Taille du texte */
+}
+
+
+/* Style des boutons */
+button{
+    background-color: navy;     /* Fond bleu marine */
+    color: white;               /* Texte blanc */
+    padding: 12px 20px;         /* Espace intérieur : 12px haut/bas, 20px gauche/droite */
+    border: none;           /* Supprime la bordure par défaut du bouton */
+    border-radius: 5px;        /* Coins légèrement arrondis */
+    cursor: pointer;         /* Le curseur devient une main au survol */
+    margin: 10px;           /* Espace autour de chaque bouton */
+}
